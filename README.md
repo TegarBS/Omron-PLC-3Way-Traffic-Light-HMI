@@ -65,10 +65,11 @@ The HMI screen provides real-time visual monitoring of **LANE 1, LANE 2, and LAN
 ## 📁 Repository Structure
 
 ```text
-omron-plc-3way-traffic-light-hmi/
+Omron-PLC-3Way-Traffic-Light-HMI/
 ├── README.md                  # Project documentation & technical overview
 ├── plc_program/
 │   ├── TrafficLight_3Way.cxp  # Omron CX-Programmer source file
+│   ├── Symbols.pdf            # Exported symbols
 │   └── LadderDiagram.pdf      # Exported ladder logic diagram (Rung 0 - 30)
 ├── hmi_project/
 │   └── TrafficLight_HMI.ipp   # Omron CX-Designer HMI project file
