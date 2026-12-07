@@ -30,6 +30,12 @@ The HMI screen provides real-time visual monitoring of **LANE 1, LANE 2, and LAN
 
 ---
 
+## 🎥 Simulation Demo Video
+
+Watch the full real-time integrated simulation between **CX-Programmer** and **CX-Designer HMI** (including live dynamic timer adjustments) via Google Drive:
+
+👉 **[Watch Simulation Demo on Google Drive](https://drive.google.com/file/d/1V-gNjjYuHvg3mq8uchtq4HHPU0Vp-cz2/view?usp=sharing)**
+
 ## 🗂️ Memory & Symbol Addressing
 
 | Category | Symbol | Address | Data Type | Description |
