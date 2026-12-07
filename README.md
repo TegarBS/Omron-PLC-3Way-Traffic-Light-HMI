@@ -1,3 +1,11 @@
+![PLC](https://img.shields.io/badge/PLC-Omron%20CX--Programmer-005EB8?style=for-the-badge&logo=omron&logoColor=white)
+![HMI](https://img.shields.io/badge/HMI-CX--Designer-0082C9?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-Ladder%20Logic%20(IEC%2061131--3)-2E7D32?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Architecture-State--Machine%20Control-F57C00?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+
+**Tags:** `omron-plc` • `cx-programmer` • `cx-designer` • `ladder-logic` • `hmi` • `industrial-automation` • `traffic-light-control` • `state-machine`
+
 # 🚦 3-Way Traffic Light Control System (Omron PLC & HMI)
 
 A 3-way intersection traffic light control simulation built with **Omron CX-Programmer** and integrated with a **CX-Designer HMI**. This project implements a **State-Machine Sequential Control** architecture featuring real-time dynamic timer configuration via Data Memory (`D1`–`D5`), multi-lane safety interlocking, and an **All-Red Safety Delay** between lane transitions.
