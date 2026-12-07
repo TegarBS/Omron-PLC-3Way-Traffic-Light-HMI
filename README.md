@@ -75,9 +75,7 @@ Omron-PLC-3Way-Traffic-Light-HMI/
 │   └── TrafficLight_HMI.ipp   # Omron CX-Designer HMI project file
 └── docs/
     ├── hmi_preview.jpg        # HMI interface screenshot
-    ├── timing_diagram.png     # 12-step sequence timing chart (TIM0 - TIM11)
-    ├── Symbols.pdf            # Complete I/O & memory symbol addressing table
-    └── Portofolio_Laporan.pdf # Full technical report & documentation
+    └──  timing_diagram.png     # 12-step sequence timing chart (TIM0 - TIM11)
 ```
 
 ## 📄 License
