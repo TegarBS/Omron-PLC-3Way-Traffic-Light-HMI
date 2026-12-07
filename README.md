@@ -78,7 +78,7 @@ Omron-PLC-3Way-Traffic-Light-HMI/
     ├── timing_diagram.png     # 12-step sequence timing chart (TIM0 - TIM11)
     ├── Symbols.pdf            # Complete I/O & memory symbol addressing table
     └── Portofolio_Laporan.pdf # Full technical report & documentation
+```
 
-
-##📄 License
+## 📄 License
 This project is licensed under the MIT License — see the LICENSE file for details.
